@@ -1,15 +1,15 @@
 {
   "default_country": "US",
-  "last_optimized": "2026-11-28",
+  "last_optimized": "2026-12-02",
   "countries": {
     "US": {
       "name": "United States",
       "currency": "USD",
       "symbol": "$",
       "rate_to_usd": 1.0,
-      "vat_note": "Prices shown before state sales tax. Free US tracked shipping.",
-      "seo_title": "PerfumeIndex — Authentic Designer & Niche Fragrance Store",
-      "seo_intro": "Verify official retail prices directly on brand websites and save up to 40% on 100% authentic, factory-sealed fragrances."
+      "vat_note": "Prices are final. No hidden sales tax at checkout. Enjoy free tracked shipping on all US orders.",
+      "seo_title": "PerfumeIndex — Authentic Designer Fragrances at Up to 70% Off Retail",
+      "seo_intro": "Compare our factory-sealed designer and niche perfumes against official retail prices. Save significantly on 100% authentic fragrances with fast, free US shipping."
     }
   },
   "products": [
@@ -24,7 +24,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "Iconic Fresh",
+      "badge": "39% Off Retail",
       "retail_usd": 120,
       "index_usd": 73,
       "direct_usd": null,
@@ -44,7 +44,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "Best Seller",
+      "badge": "40% Off Retail",
       "retail_usd": 120,
       "index_usd": 72,
       "direct_usd": null,
@@ -64,7 +64,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "Summer Classic",
+      "badge": "45% Off Retail",
       "retail_usd": 107,
       "index_usd": 58,
       "direct_usd": null,
@@ -84,7 +84,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "Crisp & Clean",
+      "badge": "65% Off Retail",
       "retail_usd": 110,
       "index_usd": 38,
       "direct_usd": null,
@@ -104,7 +104,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "Timeless",
+      "badge": "58% Off Retail",
       "retail_usd": 130,
       "index_usd": 54,
       "direct_usd": null,
@@ -124,7 +124,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "Everyday Fresh",
+      "badge": "42% Off Retail",
       "retail_usd": 110,
       "index_usd": 64,
       "direct_usd": null,
@@ -144,7 +144,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "Classic Aquatic",
+      "badge": "73% Off Retail",
       "retail_usd": 95,
       "index_usd": 26,
       "direct_usd": null,
@@ -164,7 +164,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "Top Value",
+      "badge": "75% Off Retail",
       "retail_usd": 65,
       "index_usd": 16,
       "direct_usd": null,
@@ -205,7 +205,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "Fresh & Crisp",
+      "badge": "52% Off Retail",
       "retail_usd": 98,
       "index_usd": 47,
       "direct_usd": null,
@@ -226,7 +226,7 @@
         "main character",
         "alpha male"
       ],
-      "badge": "Best Seller",
+      "badge": "18% Off Retail",
       "retail_usd": 199,
       "index_usd": 163,
       "direct_usd": null,
@@ -247,7 +247,7 @@
         "main character",
         "alpha male"
       ],
-      "badge": "Niche Icon",
+      "badge": "18% Off Retail",
       "retail_usd": 510,
       "index_usd": 418,
       "direct_usd": null,
@@ -268,7 +268,7 @@
         "main character",
         "24/7 fresh"
       ],
-      "badge": "Signature Scent",
+      "badge": "38% Off Retail",
       "retail_usd": 125,
       "index_usd": 78,
       "direct_usd": null,
@@ -289,7 +289,7 @@
         "main character",
         "24/7 fresh"
       ],
-      "badge": "All-Rounder",
+      "badge": "45% Off Retail",
       "retail_usd": 124.5,
       "index_usd": 69,
       "direct_usd": null,
@@ -310,7 +310,7 @@
         "main character",
         "24/7 fresh"
       ],
-      "badge": "Modern Classic",
+      "badge": "38% Off Retail",
       "retail_usd": 160,
       "index_usd": 100,
       "direct_usd": null,
@@ -330,7 +330,7 @@
       "vibes": [
         "main character"
       ],
-      "badge": "Refined",
+      "badge": "24% Off Retail",
       "retail_usd": 145,
       "index_usd": 110,
       "direct_usd": null,
@@ -350,7 +350,7 @@
       "vibes": [
         "main character"
       ],
-      "badge": "Crowd Pleaser",
+      "badge": "18% Off Retail",
       "retail_usd": 130,
       "index_usd": 107,
       "direct_usd": null,
@@ -371,7 +371,7 @@
         "main character",
         "24/7 fresh"
       ],
-      "badge": "High Energy",
+      "badge": "42% Off Retail",
       "retail_usd": 119,
       "index_usd": 69,
       "direct_usd": null,
@@ -392,7 +392,7 @@
         "main character",
         "24/7 fresh"
       ],
-      "badge": "Sleek & Modern",
+      "badge": "10% Off Retail",
       "retail_usd": 134,
       "index_usd": 121,
       "direct_usd": null,
@@ -412,7 +412,7 @@
       "vibes": [
         "main character"
       ],
-      "badge": "Tropical Charisma",
+      "badge": "14% Off Retail",
       "retail_usd": 138,
       "index_usd": 119,
       "direct_usd": null,
@@ -432,7 +432,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "Club & Night",
+      "badge": "44% Off Retail",
       "retail_usd": 142,
       "index_usd": 80,
       "direct_usd": null,
@@ -452,7 +452,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "Iconic Night",
+      "badge": "40% Off Retail",
       "retail_usd": 119,
       "index_usd": 72,
       "direct_usd": null,
@@ -472,7 +472,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "High Demand",
+      "badge": "14% Off Retail",
       "retail_usd": 173.5,
       "index_usd": 149,
       "direct_usd": null,
@@ -492,7 +492,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "Date Night",
+      "badge": "18% Off Retail",
       "retail_usd": 120,
       "index_usd": 98,
       "direct_usd": null,
@@ -512,7 +512,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "Bold & Sweet",
+      "badge": "30% Off Retail",
       "retail_usd": 135,
       "index_usd": 94,
       "direct_usd": null,
@@ -532,7 +532,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "Winter Beast",
+      "badge": "28% Off Retail",
       "retail_usd": 145,
       "index_usd": 104,
       "direct_usd": null,
@@ -552,7 +552,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "Date Night King",
+      "badge": "61% Off Retail",
       "retail_usd": 145,
       "index_usd": 56,
       "direct_usd": null,
@@ -572,7 +572,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "Luxury Evening",
+      "badge": "8% Off Retail",
       "retail_usd": 237.5,
       "index_usd": 218,
       "direct_usd": null,
@@ -593,7 +593,7 @@
         "alpha male",
         "main character"
       ],
-      "badge": "Niche Masterpiece",
+      "badge": "8% Off Retail",
       "retail_usd": 400,
       "index_usd": 367,
       "direct_usd": null,
@@ -613,7 +613,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "Dark & Bold",
+      "badge": "25% Off Retail",
       "retail_usd": 157,
       "index_usd": 117,
       "direct_usd": null,
@@ -633,7 +633,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "Best Seller",
+      "badge": "64% Off Retail",
       "retail_usd": 148,
       "index_usd": 54,
       "direct_usd": null,
@@ -653,7 +653,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "Iconic Fresh",
+      "badge": "43% Off Retail",
       "retail_usd": 128,
       "index_usd": 73,
       "direct_usd": null,
@@ -673,7 +673,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "Aquatic Floral",
+      "badge": "18% Off Retail",
       "retail_usd": 130,
       "index_usd": 107,
       "direct_usd": null,
@@ -693,7 +693,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "Everyday Chic",
+      "badge": "57% Off Retail",
       "retail_usd": 144.5,
       "index_usd": 62,
       "direct_usd": null,
@@ -713,7 +713,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "Crisp Apple",
+      "badge": "54% Off Retail",
       "retail_usd": 100,
       "index_usd": 46,
       "direct_usd": null,
@@ -733,7 +733,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "Pure & Clean",
+      "badge": "56% Off Retail",
       "retail_usd": 132,
       "index_usd": 58,
       "direct_usd": null,
@@ -753,7 +753,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "Classic Fresh",
+      "badge": "63% Off Retail",
       "retail_usd": 72.5,
       "index_usd": 27,
       "direct_usd": null,
@@ -773,7 +773,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "Bright Citrus",
+      "badge": "70% Off Retail",
       "retail_usd": 108,
       "index_usd": 32,
       "direct_usd": null,
@@ -793,7 +793,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "Summer Breeze",
+      "badge": "32% Off Retail",
       "retail_usd": 105,
       "index_usd": 71,
       "direct_usd": null,
@@ -813,7 +813,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "Refreshing",
+      "badge": "69% Off Retail",
       "retail_usd": 52,
       "index_usd": 16,
       "direct_usd": null,
@@ -833,7 +833,7 @@
       "vibes": [
         "9 to 5 energy"
       ],
-      "badge": "Boss Energy",
+      "badge": "18% Off Retail",
       "retail_usd": 170,
       "index_usd": 139,
       "direct_usd": null,
@@ -853,7 +853,7 @@
       "vibes": [
         "9 to 5 energy"
       ],
-      "badge": "Signature Icon",
+      "badge": "37% Off Retail",
       "retail_usd": 164,
       "index_usd": 104,
       "direct_usd": null,
@@ -873,7 +873,7 @@
       "vibes": [
         "9 to 5 energy"
       ],
-      "badge": "Modern Chic",
+      "badge": "56% Off Retail",
       "retail_usd": 185,
       "index_usd": 82,
       "direct_usd": null,
@@ -893,7 +893,7 @@
       "vibes": [
         "9 to 5 energy"
       ],
-      "badge": "Radiant Floral",
+      "badge": "26% Off Retail",
       "retail_usd": 160,
       "index_usd": 118,
       "direct_usd": null,
@@ -914,7 +914,7 @@
         "9 to 5 energy",
         "feeling fresh"
       ],
-      "badge": "Editorial",
+      "badge": "18% Off Retail",
       "retail_usd": 181,
       "index_usd": 149,
       "direct_usd": null,
@@ -934,7 +934,7 @@
       "vibes": [
         "9 to 5 energy"
       ],
-      "badge": "Pure Elegance",
+      "badge": "51% Off Retail",
       "retail_usd": 168,
       "index_usd": 82,
       "direct_usd": null,
@@ -955,7 +955,7 @@
         "9 to 5 energy",
         "sexy nights"
       ],
-      "badge": "Power Feminine",
+      "badge": "18% Off Retail",
       "retail_usd": 170,
       "index_usd": 139,
       "direct_usd": null,
@@ -976,7 +976,7 @@
         "9 to 5 energy",
         "sexy nights"
       ],
-      "badge": "High Demand",
+      "badge": "1% Off Retail",
       "retail_usd": 185,
       "index_usd": 183,
       "direct_usd": null,
@@ -996,7 +996,7 @@
       "vibes": [
         "9 to 5 energy"
       ],
-      "badge": "Timeless Class",
+      "badge": "43% Off Retail",
       "retail_usd": 165,
       "index_usd": 94,
       "direct_usd": null,
@@ -1016,7 +1016,7 @@
       "vibes": [
         "9 to 5 energy"
       ],
-      "badge": "Daily Luxury",
+      "badge": "46% Off Retail",
       "retail_usd": 118,
       "index_usd": 64,
       "direct_usd": null,
@@ -1036,7 +1036,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "Night Out Icon",
+      "badge": "9% Off Retail",
       "retail_usd": 173,
       "index_usd": 158,
       "direct_usd": null,
@@ -1056,7 +1056,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "Date Night",
+      "badge": "33% Off Retail",
       "retail_usd": 164,
       "index_usd": 110,
       "direct_usd": null,
@@ -1076,7 +1076,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "Showstopper",
+      "badge": "37% Off Retail",
       "retail_usd": 185,
       "index_usd": 117,
       "direct_usd": null,
@@ -1096,7 +1096,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "Bold & Sweet",
+      "badge": "37% Off Retail",
       "retail_usd": 160,
       "index_usd": 101,
       "direct_usd": null,
@@ -1116,7 +1116,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "Seductive",
+      "badge": "18% Off Retail",
       "retail_usd": 118,
       "index_usd": 97,
       "direct_usd": null,
@@ -1136,7 +1136,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "Velvet Mystery",
+      "badge": "42% Off Retail",
       "retail_usd": 158,
       "index_usd": 91,
       "direct_usd": null,
@@ -1157,7 +1157,7 @@
         "sexy nights",
         "9 to 5 energy"
       ],
-      "badge": "Passionate",
+      "badge": "34% Off Retail",
       "retail_usd": 165,
       "index_usd": 109,
       "direct_usd": null,
@@ -1177,7 +1177,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "Glamorous",
+      "badge": "47% Off Retail",
       "retail_usd": 140,
       "index_usd": 74,
       "direct_usd": null,
@@ -1197,7 +1197,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "Goddess Vibe",
+      "badge": "56% Off Retail",
       "retail_usd": 165,
       "index_usd": 73,
       "direct_usd": null,
@@ -1217,7 +1217,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "Evening Glam",
+      "badge": "32% Off Retail",
       "retail_usd": 150,
       "index_usd": 102,
       "direct_usd": null,
