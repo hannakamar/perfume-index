@@ -1,15 +1,15 @@
 {
   "default_country": "US",
-  "last_optimized": "2026-12-02",
+  "last_optimized": "2026-12-04",
   "countries": {
     "US": {
       "name": "United States",
       "currency": "USD",
       "symbol": "$",
       "rate_to_usd": 1.0,
-      "vat_note": "Prices are final. No hidden sales tax at checkout. Enjoy free tracked shipping on all US orders.",
-      "seo_title": "PerfumeIndex — Authentic Designer Fragrances at Up to 70% Off Retail",
-      "seo_intro": "Compare our factory-sealed designer and niche perfumes against official retail prices. Save significantly on 100% authentic fragrances with fast, free US shipping."
+      "vat_note": "Transparent pricing: No hidden sales tax at checkout. All orders include free, fully tracked US shipping.",
+      "seo_title": "PerfumeIndex — Authentic Designer Fragrances at Up to 75% Off Retail",
+      "seo_intro": "Stop overpaying for luxury. Compare our factory-sealed designer and niche perfumes against official retail prices. Get 100% authentic fragrances delivered fast with free US shipping."
     }
   },
   "products": [
@@ -20,11 +20,11 @@
       "name": "Acqua Di Gio Eau de Toilette",
       "size": "100ml / 3.3 oz",
       "gender": "Men",
-      "notes": "Marine Notes, Calabrian Bergamot, Neroli, Green Tangerine, Rosemary, Cedar",
+      "notes": "Marine Notes, Bergamot, Neroli, Green Tangerine, Rosemary, Cedar",
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "39% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 120,
       "index_usd": 73,
       "direct_usd": null,
@@ -44,7 +44,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "40% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 120,
       "index_usd": 72,
       "direct_usd": null,
@@ -64,7 +64,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "45% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 107,
       "index_usd": 58,
       "direct_usd": null,
@@ -84,7 +84,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "65% Off Retail",
+      "badge": "High Savings",
       "retail_usd": 110,
       "index_usd": 38,
       "direct_usd": null,
@@ -104,7 +104,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "58% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 130,
       "index_usd": 54,
       "direct_usd": null,
@@ -124,7 +124,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "42% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 110,
       "index_usd": 64,
       "direct_usd": null,
@@ -144,7 +144,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "73% Off Retail",
+      "badge": "High Savings",
       "retail_usd": 95,
       "index_usd": 26,
       "direct_usd": null,
@@ -164,7 +164,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "75% Off Retail",
+      "badge": "High Savings",
       "retail_usd": 65,
       "index_usd": 16,
       "direct_usd": null,
@@ -185,7 +185,7 @@
         "24/7 fresh",
         "main character"
       ],
-      "badge": "Office Clean",
+      "badge": "Best Seller",
       "retail_usd": 130,
       "index_usd": 125,
       "direct_usd": null,
@@ -205,7 +205,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "52% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 98,
       "index_usd": 47,
       "direct_usd": null,
@@ -221,12 +221,12 @@
       "name": "Sauvage Parfum",
       "size": "100ml / 3.4 oz",
       "gender": "Men",
-      "notes": "Calabrian Bergamot, Mandarin, Sri Lankan Sandalwood, Tonka Bean, Vanilla",
+      "notes": "Calabrian Bergamot, Mandarin, Sandalwood, Tonka Bean, Vanilla",
       "vibes": [
         "main character",
         "alpha male"
       ],
-      "badge": "18% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 199,
       "index_usd": 163,
       "direct_usd": null,
@@ -247,7 +247,7 @@
         "main character",
         "alpha male"
       ],
-      "badge": "18% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 510,
       "index_usd": 418,
       "direct_usd": null,
@@ -268,7 +268,7 @@
         "main character",
         "24/7 fresh"
       ],
-      "badge": "38% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 125,
       "index_usd": 78,
       "direct_usd": null,
@@ -284,12 +284,12 @@
       "name": "Versace Pour Homme Dylan Blue Eau de Toilette",
       "size": "100ml / 3.4 oz",
       "gender": "Men",
-      "notes": "Calabrian Bergamot, Grapefruit, Water Notes, Ambroxan, Black Pepper, Incense",
+      "notes": "Bergamot, Grapefruit, Water Notes, Ambroxan, Black Pepper, Incense",
       "vibes": [
         "main character",
         "24/7 fresh"
       ],
-      "badge": "45% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 124.5,
       "index_usd": 69,
       "direct_usd": null,
@@ -310,7 +310,7 @@
         "main character",
         "24/7 fresh"
       ],
-      "badge": "38% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 160,
       "index_usd": 100,
       "direct_usd": null,
@@ -330,7 +330,7 @@
       "vibes": [
         "main character"
       ],
-      "badge": "24% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 145,
       "index_usd": 110,
       "direct_usd": null,
@@ -350,7 +350,7 @@
       "vibes": [
         "main character"
       ],
-      "badge": "18% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 130,
       "index_usd": 107,
       "direct_usd": null,
@@ -366,12 +366,12 @@
       "name": "Invictus Eau de Toilette",
       "size": "100ml / 3.4 oz",
       "gender": "Men",
-      "notes": "Sea Notes, Grapefruit, Mandarin Orange, Bay Leaf, Jasmine, Ambergris, Guaiac Wood",
+      "notes": "Sea Notes, Grapefruit, Mandarin, Bay Leaf, Jasmine, Ambergris, Guaiac Wood",
       "vibes": [
         "main character",
         "24/7 fresh"
       ],
-      "badge": "42% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 119,
       "index_usd": 69,
       "direct_usd": null,
@@ -392,7 +392,7 @@
         "main character",
         "24/7 fresh"
       ],
-      "badge": "10% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 134,
       "index_usd": 121,
       "direct_usd": null,
@@ -412,7 +412,7 @@
       "vibes": [
         "main character"
       ],
-      "badge": "14% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 138,
       "index_usd": 119,
       "direct_usd": null,
@@ -432,7 +432,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "44% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 142,
       "index_usd": 80,
       "direct_usd": null,
@@ -452,7 +452,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "40% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 119,
       "index_usd": 72,
       "direct_usd": null,
@@ -472,7 +472,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "14% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 173.5,
       "index_usd": 149,
       "direct_usd": null,
@@ -492,7 +492,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "18% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 120,
       "index_usd": 98,
       "direct_usd": null,
@@ -512,7 +512,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "30% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 135,
       "index_usd": 94,
       "direct_usd": null,
@@ -532,7 +532,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "28% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 145,
       "index_usd": 104,
       "direct_usd": null,
@@ -552,7 +552,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "61% Off Retail",
+      "badge": "High Savings",
       "retail_usd": 145,
       "index_usd": 56,
       "direct_usd": null,
@@ -572,7 +572,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "8% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 237.5,
       "index_usd": 218,
       "direct_usd": null,
@@ -593,7 +593,7 @@
         "alpha male",
         "main character"
       ],
-      "badge": "8% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 400,
       "index_usd": 367,
       "direct_usd": null,
@@ -613,7 +613,7 @@
       "vibes": [
         "alpha male"
       ],
-      "badge": "25% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 157,
       "index_usd": 117,
       "direct_usd": null,
@@ -633,7 +633,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "64% Off Retail",
+      "badge": "High Savings",
       "retail_usd": 148,
       "index_usd": 54,
       "direct_usd": null,
@@ -653,7 +653,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "43% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 128,
       "index_usd": 73,
       "direct_usd": null,
@@ -673,7 +673,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "18% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 130,
       "index_usd": 107,
       "direct_usd": null,
@@ -693,7 +693,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "57% Off Retail",
+      "badge": "High Savings",
       "retail_usd": 144.5,
       "index_usd": 62,
       "direct_usd": null,
@@ -713,7 +713,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "54% Off Retail",
+      "badge": "High Savings",
       "retail_usd": 100,
       "index_usd": 46,
       "direct_usd": null,
@@ -733,7 +733,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "56% Off Retail",
+      "badge": "High Savings",
       "retail_usd": 132,
       "index_usd": 58,
       "direct_usd": null,
@@ -753,7 +753,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "63% Off Retail",
+      "badge": "High Savings",
       "retail_usd": 72.5,
       "index_usd": 27,
       "direct_usd": null,
@@ -773,7 +773,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "70% Off Retail",
+      "badge": "High Savings",
       "retail_usd": 108,
       "index_usd": 32,
       "direct_usd": null,
@@ -789,11 +789,11 @@
       "name": "Versace Pour Femme Dylan Turquoise Eau de Toilette",
       "size": "100ml / 3.4 oz",
       "gender": "Women",
-      "notes": "Lemon, Mandarin Orange, Pink Pepper, Guava, Freesia, Cassis, Clearwood, Musk",
+      "notes": "Lemon, Mandarin, Pink Pepper, Guava, Freesia, Cassis, Clearwood, Musk",
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "32% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 105,
       "index_usd": 71,
       "direct_usd": null,
@@ -813,7 +813,7 @@
       "vibes": [
         "feeling fresh"
       ],
-      "badge": "69% Off Retail",
+      "badge": "High Savings",
       "retail_usd": 52,
       "index_usd": 16,
       "direct_usd": null,
@@ -829,11 +829,11 @@
       "name": "Libre Eau de Parfum",
       "size": "90ml / 3 oz",
       "gender": "Women",
-      "notes": "Lavender, Mandarin Orange, Black Currant, Orange Blossom, Jasmine, Madagascar Vanilla, Musk",
+      "notes": "Lavender, Mandarin, Black Currant, Orange Blossom, Jasmine, Vanilla, Musk",
       "vibes": [
         "9 to 5 energy"
       ],
-      "badge": "18% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 170,
       "index_usd": 139,
       "direct_usd": null,
@@ -853,7 +853,7 @@
       "vibes": [
         "9 to 5 energy"
       ],
-      "badge": "37% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 164,
       "index_usd": 104,
       "direct_usd": null,
@@ -873,7 +873,7 @@
       "vibes": [
         "9 to 5 energy"
       ],
-      "badge": "56% Off Retail",
+      "badge": "High Savings",
       "retail_usd": 185,
       "index_usd": 82,
       "direct_usd": null,
@@ -889,11 +889,11 @@
       "name": "My Way Eau de Parfum",
       "size": "90ml / 3 oz",
       "gender": "Women",
-      "notes": "Orange Blossom, Bergamot, Tuberose, Indian Jasmine, Madagascar Vanilla, White Musk, Cedar",
+      "notes": "Orange Blossom, Bergamot, Tuberose, Indian Jasmine, Vanilla, White Musk, Cedar",
       "vibes": [
         "9 to 5 energy"
       ],
-      "badge": "26% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 160,
       "index_usd": 118,
       "direct_usd": null,
@@ -914,7 +914,7 @@
         "9 to 5 energy",
         "feeling fresh"
       ],
-      "badge": "18% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 181,
       "index_usd": 149,
       "direct_usd": null,
@@ -934,7 +934,7 @@
       "vibes": [
         "9 to 5 energy"
       ],
-      "badge": "51% Off Retail",
+      "badge": "High Savings",
       "retail_usd": 168,
       "index_usd": 82,
       "direct_usd": null,
@@ -950,12 +950,12 @@
       "name": "Valentino Donna Born In Roma Eau de Parfum",
       "size": "100ml / 3.4 oz",
       "gender": "Women",
-      "notes": "Black Currant, Pink Pepper, Bergamot, Jasmine Sambac, Bourbon Vanilla, Cashmeran",
+      "notes": "Black Currant, Pink Pepper, Bergamot, Jasmine Sambac, Vanilla, Cashmeran",
       "vibes": [
         "9 to 5 energy",
         "sexy nights"
       ],
-      "badge": "18% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 170,
       "index_usd": 139,
       "direct_usd": null,
@@ -971,12 +971,12 @@
       "name": "Prada Paradoxe Intense Eau de Parfum",
       "size": "90ml / 3 oz",
       "gender": "Women",
-      "notes": "Pear, Neroli, Bergamot, Moss, Jasmine, Amber, Ambrofix, Serenolide, Bourbon Vanilla",
+      "notes": "Pear, Neroli, Bergamot, Moss, Jasmine, Amber, Ambrofix, Serenolide, Vanilla",
       "vibes": [
         "9 to 5 energy",
         "sexy nights"
       ],
-      "badge": "1% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 185,
       "index_usd": 183,
       "direct_usd": null,
@@ -996,7 +996,7 @@
       "vibes": [
         "9 to 5 energy"
       ],
-      "badge": "43% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 165,
       "index_usd": 94,
       "direct_usd": null,
@@ -1016,7 +1016,7 @@
       "vibes": [
         "9 to 5 energy"
       ],
-      "badge": "46% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 118,
       "index_usd": 64,
       "direct_usd": null,
@@ -1036,7 +1036,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "9% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 173,
       "index_usd": 158,
       "direct_usd": null,
@@ -1056,7 +1056,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "33% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 164,
       "index_usd": 110,
       "direct_usd": null,
@@ -1076,7 +1076,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "37% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 185,
       "index_usd": 117,
       "direct_usd": null,
@@ -1092,11 +1092,11 @@
       "name": "Scandal Eau de Parfum",
       "size": "80ml / 2.7 oz",
       "gender": "Women",
-      "notes": "Blood Orange, Mandarin Orange, Honey, Gardenia, Orange Blossom, Beeswax, Caramel, Patchouli",
+      "notes": "Blood Orange, Mandarin, Honey, Gardenia, Orange Blossom, Beeswax, Caramel, Patchouli",
       "vibes": [
         "sexy nights"
       ],
-      "badge": "37% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 160,
       "index_usd": 101,
       "direct_usd": null,
@@ -1116,7 +1116,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "18% Off Retail",
+      "badge": "Best Seller",
       "retail_usd": 118,
       "index_usd": 97,
       "direct_usd": null,
@@ -1136,7 +1136,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "42% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 158,
       "index_usd": 91,
       "direct_usd": null,
@@ -1157,7 +1157,7 @@
         "sexy nights",
         "9 to 5 energy"
       ],
-      "badge": "34% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 165,
       "index_usd": 109,
       "direct_usd": null,
@@ -1177,7 +1177,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "47% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 140,
       "index_usd": 74,
       "direct_usd": null,
@@ -1197,7 +1197,7 @@
       "vibes": [
         "sexy nights"
       ],
-      "badge": "56% Off Retail",
+      "badge": "High Savings",
       "retail_usd": 165,
       "index_usd": 73,
       "direct_usd": null,
@@ -1213,11 +1213,11 @@
       "name": "I Want Choo Eau de Parfum",
       "size": "100ml / 3.3 oz",
       "gender": "Women",
-      "notes": "Mandarin Orange, Peach, Red Spider Lily, Jasmine, Vanilla",
+      "notes": "Mandarin, Peach, Red Spider Lily, Jasmine, Vanilla",
       "vibes": [
         "sexy nights"
       ],
-      "badge": "32% Off Retail",
+      "badge": "Top Value",
       "retail_usd": 150,
       "index_usd": 102,
       "direct_usd": null,
