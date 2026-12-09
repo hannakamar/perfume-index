@@ -1,14 +1,14 @@
 {
   "default_country": "US",
-  "last_optimized": "2026-12-05",
+  "last_optimized": "2026-12-09",
   "countries": {
     "US": {
       "name": "United States",
       "currency": "USD",
       "symbol": "$",
       "rate_to_usd": 1.0,
-      "vat_note": "Transparent pricing: No hidden sales tax at checkout. All orders include free, fully tracked US shipping with factory-sealed authenticity guaranteed.",
-      "seo_title": "PerfumeIndex — Authentic Designer Fragrances at Up to 75% Off Retail",
+      "vat_note": "Transparent pricing: No hidden sales tax or surprise fees at checkout. All orders feature factory-sealed, 100% authentic designer fragrances with free, fully tracked US shipping.",
+      "seo_title": "PerfumeIndex — Authentic Designer & Niche Fragrances | Up to 75% Off Retail",
       "seo_intro": "Stop overpaying for luxury. Compare our factory-sealed designer and niche perfumes against official retail prices. Get 100% authentic fragrances delivered fast with free US shipping."
     }
   },
@@ -64,7 +64,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "Top Value",
+      "badge": "High Savings",
       "retail_usd": 107,
       "index_usd": 58,
       "direct_usd": null,
@@ -104,7 +104,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "Top Value",
+      "badge": "High Savings",
       "retail_usd": 130,
       "index_usd": 54,
       "direct_usd": null,
@@ -205,7 +205,7 @@
       "vibes": [
         "24/7 fresh"
       ],
-      "badge": "Top Value",
+      "badge": "High Savings",
       "retail_usd": 98,
       "index_usd": 47,
       "direct_usd": null,
