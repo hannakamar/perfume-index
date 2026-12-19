@@ -1,13 +1,13 @@
 {
   "default_country": "US",
-  "last_optimized": "2026-12-17",
+  "last_optimized": "2026-12-19",
   "countries": {
     "US": {
       "name": "United States",
       "currency": "USD",
       "symbol": "$",
       "rate_to_usd": 1.0,
-      "vat_note": "Transparent pricing: No hidden sales tax or surprise fees. We provide 100% authentic, factory-sealed designer fragrances at prices significantly lower than department stores, with free, fully tracked US shipping.",
+      "vat_note": "Transparent pricing: No hidden sales tax or surprise fees. We offer 100% authentic, factory-sealed designer fragrances at prices significantly lower than department stores, with free, fully tracked US shipping.",
       "seo_title": "PerfumeIndex: Authentic Designer Fragrances | Save Up to 75% vs Retail",
       "seo_intro": "Stop paying full retail for luxury scents. Compare our factory-sealed designer and niche perfumes against official store prices. Get 100% authentic fragrances delivered fast with free US shipping."
     }
